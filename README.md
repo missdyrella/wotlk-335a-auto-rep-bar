@@ -1,21 +1,32 @@
-# AutoRepSwitch
+# AutoRepBar (WotLK 3.3.5a)
 
-**AutoRepSwitch** is a lightweight World of Warcraft (Wrath of the Lich King 3.3.5a) addon created for ChromieCraft. It automatically updates your watched reputation bar to any faction whenever you gain standing with them.
+A lightweight, zero-config addon for World of Warcraft: Wrath of the Lich King (3.3.5a / Interface `30300`) that automatically switches your watched reputation bar whenever you gain reputation with a faction.
 
 ## Features
+- **Automatic Switching:** Listens for `CHAT_MSG_COMBAT_FACTION_CHANGE` and immediately updates your watched reputation bar to the faction you just gained standing with.
+- **Locale-Safe Pattern Matching:** Dynamically builds its matching pattern from the client's `FACTION_STANDING_INCREASED` global string, so it works across localized 3.3.5a clients.
+- **Collapsed Header Support:** Automatically expands collapsed faction headers in your Reputation tab so child factions can be found and tracked.
+- **Lightweight:** Zero saved variables, zero configuration UI, and minimal memory/CPU footprint.
 
-- **Automatic Switching:** Instantly sets your active reputation bar to whatever faction gained points.
-- **Header Expansion Support:** Automatically expands collapsed faction headers (e.g., *Horde Expedition*, *Alliance Vanguard*) to ensure child factions are properly tracked.
-- **Locale Safe:** Uses native WoW global strings so it works across standard game client languages without modification.
-- **Zero Configuration:** Plug-and-play with no slash commands or settings menu required.
+## Requirements
+- **World of Warcraft:** 3.3.5a (Interface: `30300`)
 
 ## Installation
+1. Download or clone this repository:
+   ```bash
+   git clone https://github.com/missdyrella/wotlk-335a-auto-rep-bar.git
+   ```
+2. Copy the `AutoRepBar` folder into your WoW AddOns directory:
+   ```text
+   <WoW Folder>\Interface\AddOns\AutoRepBar\
+   ```
+3. Ensure **AutoRepBar** is enabled on the character select screen.
+4. Gain reputation with any faction in-game—your watched reputation bar will switch automatically.
 
-1. Download or save `AutoRepSwitch.toc`, `AutoRepSwitch.lua`, and `README.md`.
-2. Move the `AutoRepSwitch` folder into your WoW AddOns directory:
-   `World of Warcraft\Interface\AddOns\AutoRepSwitch\`
-3. Restart your client or reload the UI (`/reload`).
+## Notes
+- When gaining reputation with multiple factions simultaneously (such as capital city spillover rep), the last faction message received will be the one displayed on your watched bar.
+- Expanding a collapsed faction header to locate a child faction leaves that header expanded in your Reputation tab.
 
-## Author
-
-Created by **Dyrella**.
+## Links
+- **Repository:** https://github.com/missdyrella/wotlk-335a-auto-rep-bar
+- **Author:** Dyrella

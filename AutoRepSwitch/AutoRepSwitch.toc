@@ -1,7 +1,0 @@
-## Interface: 30300
-## Title: AutoRepSwitch
-## Notes: Automatically switches watched reputation bar when gaining reputation.
-## Author: Dyrella
-## Version: 1.0
-
-AutoRepSwitch.lua

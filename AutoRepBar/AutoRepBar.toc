@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: AdiBags - ItemRack Sets Filter
+## Notes: Filter for AdiBags to group items saved in ItemRack sets.
+## Author: Dyrella
+## Version: 1.1
+## X-Website: https://github.com/missdyrella/wotlk-335a-adibags-itemrack
+## Dependencies: AdiBags, ItemRack
+
+AdiBags_ItemRack.lua
